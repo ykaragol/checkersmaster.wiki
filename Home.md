@@ -11,7 +11,7 @@ This implementation includes the following algorithms:
 
 Various evaluation functions are presented such as:
 
-* Men Count Evaluation: This evaluation type basically evaluates which player has most men and kings.
-* Weightened Men Count Evaluation: Men and kings have different weights.
-* Playable Weightened Men Count Evaluation: If a man of king cannot play, it is not counted.
-* Ratio Weightened Men Count Evaluation: Compares not the count of men or kings, but ratio of count.
+* **Men Count Evaluation:** This evaluation type basically evaluates which player has most men and kings.
+* **Weightened Men Count Evaluation:** Men and kings have different weights.
+* **Playable Weightened Men Count Evaluation:** If a man of king cannot play, it is not counted.
+* **Ratio Weightened Men Count Evaluation:** Compares not the count of men or kings, but ratio of count.
