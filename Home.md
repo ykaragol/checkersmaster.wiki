@@ -1,1 +1,17 @@
 Welcome to the checkersmaster wiki!
+
+This project is an Implementation of Checkers Game, a turn based game.
+To get information about Checkers Game, please refer to [Wikipedia](http://en.wikipedia.org/wiki/Draughts)
+
+This implementation includes the following algorithms:
+* [Greedy Algorithm](http://en.wikipedia.org/wiki/Greedy_algorithm)
+* [Min-Max Algorithm](http://en.wikipedia.org/wiki/Minimax)
+* [Alpha-Beta Pruning](http://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning)
+
+
+Various evaluation functions are presented such as:
+
+* Men Count Evaluation: This evaluation type basically evaluates which player has most men and kings.
+* Weightened Men Count Evaluation: Men and kings have different weights.
+* Playable Weightened Men Count Evaluation: If a man of king cannot play, it is not counted.
+* Ratio Weightened Men Count Evaluation: Compares not the count of men or kings, but ratio of count.
