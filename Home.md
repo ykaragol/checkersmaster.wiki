@@ -1,6 +1,6 @@
 Welcome to the checkersmaster wiki!
 
-This project is an Implementation of Checkers Game, a turn based game.
+This project is an Implementation of a turn-based game, Checkers.
 To get information about Checkers Game, please refer to [Wikipedia](http://en.wikipedia.org/wiki/Draughts)
 
 This implementation includes the following algorithms:
